@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ================= GLOBAL RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* 🌍 Responsive Font Scaling */
+  html {
+    font-size: 1vw;
+    line-height: 1;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+    overflow-y: visible;
+  }
+
+   h1 {
+    font-size: 2.5rem;
+    line-height: normal;
+  }
+
+ h2 {
+    font-size: 2rem;
+  }
+
+ h3 {
+    font-size: 1.8rem;
+  }
+h4 {
+    font-size: 1.5rem;
+  }
+ h5 {
+    font-size: 1.2rem;
+  }
+
+  h6 {
+    font-size: 1.1rem;
+  }
+
+ p {
+    font-size: 1rem;
+  }
+/* ================= BODY ================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9fafb;
+    color: #111827;
+    scroll-behavior: smooth;
+    font-size: 1.2rem;
+    line-height: 1.4;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    @apply max-w-7xl mx-auto px-4;
+}
+
+/* ================= HEADINGS ================= */
+h1,
+h2,
+h3,
+h4 {
+    @apply font-bold text-gray-900;
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+    @apply px-6 py-2 rounded-xl font-semibold transition duration-300;
+}
+
+.btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700;
+}
+
+.btn-secondary {
+    @apply bg-gray-200 text-gray-800 hover:bg-gray-300;
+}
+
+/* ================= CARD ================= */
+.card {
+    @apply bg-white rounded-2xl shadow-md p-5 hover:shadow-xl transition duration-300;
+}
+
+/* ================= SCROLLBAR ================= */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3b82f6;
+    border-radius: 10px;
+}
+@media (max-width: 991px) {
+    html {
+      font-size: 10px;
+    }
+  }

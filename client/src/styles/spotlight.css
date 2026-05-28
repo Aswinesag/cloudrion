@@ -1,0 +1,23 @@
+
+.spotlight-glow {
+  --mouse-x: 50vw;
+  --mouse-y: 50vh;
+
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+
+  background: radial-gradient(
+    550px circle at var(--mouse-x) var(--mouse-y),
+    rgba(223, 190, 137, 0.2) 0%,
+    rgba(223, 190, 137, 0.08) 40%,
+    transparent 70%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spotlight-glow {
+    display: none;
+  }
+}

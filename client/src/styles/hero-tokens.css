@@ -1,0 +1,17 @@
+/* CloudRion design tokens — shared across hero variants */
+:root {
+  --cr-brand: #ff5e14;
+  --cr-brand-light: #ff8a4c;
+  --cr-pink: #ec4899;
+  --cr-dark: #090909;
+  --cr-surface: #f9fafb;
+  --cr-text: #111827;
+  --cr-overlay: rgba(0, 0, 0, 0.65);
+  --cr-gold: rgba(223, 190, 137, 0.12);
+  --cr-glass: rgba(255, 255, 255, 0.05);
+  --cr-border: rgba(255, 255, 255, 0.2);
+  --cr-muted: rgba(255, 255, 255, 0.7);
+  --cr-gradient: linear-gradient(135deg, var(--cr-brand) 0%, var(--cr-pink) 100%);
+  --cr-hero-pad: clamp(1.25rem, 3.5vw, 3.5rem);
+  --cr-nav-offset: clamp(5.5rem, 12vh, 7.5rem);
+}
